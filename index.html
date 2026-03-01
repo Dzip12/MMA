@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eagles</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="icon" type="image/x-icon" href="assets/images/logo.webp">
+</head>
+<body>
+    <header>
+        <nav>
+            <span>
+                <img src="assets/images/uk.png" onclick="setLanguage('en')">
+                <img src="assets/images/srb.png" onclick="setLanguage('rs')">
+            </span>
+            <h1>Eagles</h1>
+            <ul>
+                <li><a href="#welcome">Home</a></li>
+                <li><a href="#classes">Classes</a></li>
+                <li><a href="trainers">Trainers</a></li>
+                <li><a href="memberships">Memberships</a></li>
+            </ul>
+        </nav>
+        <div id="background"></div>
+    </header>
+
+    <main>
+        <div id="welcome">
+            <h2>MMA gym Eagles</h2>
+            <p data-key="welcomesubtitle">
+                Welcome to our MMA gym Eagles, where we are dedicated to helping you achieve your fitness and 
+                martial arts goals.
+            </p>
+        </div>
+
+        <div id="classes" class="classes">
+            <h2>Classes</h2>
+            <div class="myClass">
+                <div>
+                    <img src="assets/images/bjj-spar.webp">
+                    <h3>BJJ</h3>
+                    </p>
+                    <p data-key="bjj">
+                        Brazilian Jiu-Jitsu (BJJ) is a martial art and combat sport that focuses on grappling 
+                        and ground fighting.
+                    </p>
+                </div>
+                <div>
+                    <img src="assets/images/kickbox-spar.webp">
+                    <h3>Kick Box</h3>
+                    <p data-key="kickbox">
+                        Kickboxing is a high-energy martial art that combines elements of traditional boxing 
+                        with powerful kicks.
+                    </p>
+                </div>
+                <div>
+                    <img src="assets/images/mma-spar.webp">
+                    <h3>MMA</h3>
+                    <p data-key="mma">
+                        Mixed Martial Arts (MMA) is a full-contact combat sport that combines techniques from 
+                        various martial arts disciplines.
+                    </p>
+                </div>
+            </div>
+            <a href="#schedule" data-key="viewschedule">View schedule</a>
+        </div>
+
+        <div id="trainers" class="classes">
+            <h2>Trainers</h2>
+            <div class="myClass">
+                <div>
+                    <img src="assets/images/bjj-trainer.webp">
+                    <h3>Bob Muller</h3>
+                    <p class="titles">BJJ Black Belt | 5x World Champion</p>
+                    <p data-key="bjjtrainer">A Brazilian Jiu-Jitsu master known for his technical precision and calm teaching style</p>
+                    <span>Gi expert</span>
+                </div>
+                <div>
+                    <img src="assets/images/kickbox-trainer.webp">
+                    <h3>Aleksa Milosevic</h3>
+                    <p class="titles">4x World Muay Thai Champion | 32-3 Pro Record</p>
+                    <p data-key="kickboxrainer">A kickboxing expert who inspires his students with discipline and relentless energy</p>
+                    <span>Muay Thai and knee expert</span>
+                </div>
+                <div>
+                    <img src="assets/images/mma-trainer.webp">
+                    <h3>Giovani Giorgio</h3>
+                    <p class="titles">4x National Champion | 26-4 Pro Record</p>
+                    <p data-key="mmatrainer">An MMA master recognized for blending diverse fighting techniques into powerful strategies</p>
+                    <span>Striking and greco-roman expert</span>
+                </div>
+            </div>
+        </div>
+
+        <div id="membership" class="classes">
+            <h2>Memberships</h2>
+            <div class="myClass">
+                <div>
+                    <h3>Basic plan</h3>
+                    <p data-key="basic">Perfect for begginers</p>
+                    <span><span>40€</span>/month</span>
+                    <ul>
+                        <li data-key="classes4"><i>✔</i> 4 classes/week</li>
+                        <li data-key="access"><i>✔</i> Access to gym equipment</li>
+                        <li data-key="nopl"><i id="no">✖</i> No private lessons</li>
+                    </ul>
+                    <button data-key="getstarted">GET STARTED</button>
+                </div>
+                <div class="highlighted">
+                    <span id="popular">Most popular</span>
+                    <h3>Pro plan</h3>
+                    <p data-key="pro">For serious practitioners</p>
+                    <span><span>60€</span>/month</span>
+                    <ul>
+                        <li data-key="classes5"><i>✔</i> 5 classes/week</li>
+                        <li data-key="access"><i>✔</i> Access to gym equipment</li>
+                        <li data-key="sparring1"><i>✔</i> 1 sparring/week</li>
+                        <li data-key="pl1"><i>✔</i> 1 private lessons/week</li>
+                    </ul>
+                    <button data-key="getstarted">GET STARTED</button>
+                </div>
+                <div>
+                    <h3>Elite plan</h3>
+                    <p data-key="elite">For competitors</p>
+                    <span><span>100€</span>/month</span>
+                    <ul>
+                        <li data-key="classesun"><i>✔</i> Unlimited classes</li>
+                        <li data-key="access"><i>✔</i> Access to gym equipment</li>
+                        <li data-key="sparring2"><i>✔</i> Unlimited sparring</li>
+                        <li data-key="pl2"><i>✔</i> 2 private lessons/week</li>
+                        <li data-key="ccoach"><i>✔</i> Competition coaching</li>
+                    </ul>
+                    <button data-key="getstarted">GET STARTED</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="classes" id="schedule">
+            <h2 data-key="schedule">Schedule</h2>
+            <table>
+                <tr>
+                    <th data-key="time">Time</th>
+                    <th data-key="mon">Monday</th>
+                    <th data-key="tue">Tuesday</th>
+                    <th data-key="wed">Wednesday</th>
+                    <th data-key="thu">Thursday</th>
+                    <th data-key="fri">Friday</th>
+                    <th data-key="sat">Saturday</th>
+                </tr>
+                <tr>
+                    <td>10:00 - 11:00</td>
+                    <td>KKBX</td>
+                    <td>KKBX</td>
+                    <td>KKBX</td>
+                    <td>KKBX</td>
+                    <td>KKBX</td>
+                    <td>KKBX</td>
+                </tr>
+                <tr>
+                    <td>11:00 - 12:00</td>
+                    <td>BJJ</td>
+                    <td>BJJ</td>
+                    <td>BJJ</td>
+                    <td>BJJ</td>
+                    <td>BJJ</td>
+                    <td>BJJ</td>
+                </tr>
+                <tr>
+                    <td>12:00 - 13:00</td>
+                    <td>MMA</td>
+                    <td>MMA</td>
+                    <td>MMA</td>
+                    <td>MMA</td>
+                    <td>MMA</td>
+                    <td>MMA</td>
+                </tr>
+                <tr>
+                    <td>19:00 - 20:00</td>
+                    <td></td>
+                    <td></td>
+                    <td>SPARRING</td>
+                    <td></td>
+                    <td></td>
+                    <td>SPARRING</td>
+                </tr>
+            </table>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-main">
+            <div class="footer-content">
+                <div>
+                    <h3>Contact</h3>
+                    <ul>
+                        <li>Address: Fakestreet 123</li>
+                        <li>Phone: 123/4567890</li>
+                        <li>Email: fakemail@gmail.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Privacy</h3>
+                    <ul>
+                        <li><a href="">Terms of Service</a></li>
+                        <li><a href="">Privacy Policy</a></li>
+                        <li><a href="">Cookie Policy</a></li>
+                </div>
+                <div>
+                    <h3>FAQ</h3>
+                    <ul>
+                        <li><a href="">Shipping</a></li>
+                        <li><a href="">Returns</a></li>
+                        <li><a href="">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div>
+                <form action="" method="">
+                    <label data-key="name">Name</label>
+                    <input type="text" name="name" placeholder="Your Name">
+                    <label>Email</label>
+                    <input type="email" name="email" placeholder="your@email.com">
+                    <label data-key="message">Message</label>
+                    <textarea name="message" rows="4" placeholder="Your message..."></textarea>
+                    <button type="submit" data-key="sendmessage">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+        <hr>
+        <p data-key="rights">&copy;2025 MMA gym Eagles. All rights reserved.</p>
+    </footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
